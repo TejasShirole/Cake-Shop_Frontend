@@ -1,0 +1,79 @@
+.cake-details-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff0f6;
+    padding: 20px;
+    border-radius: 16px;
+    max-width: 800px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+    gap: 20px;
+}
+.cake-details-card img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 16px;
+}
+.cake-details-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.cake-details-info h2 {
+    font-size: 2rem;
+    color: #cc0077;
+    margin-bottom: 10px;
+}
+.cake-details-desc {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.5;
+    max-height: 100px;
+    max-width: 300px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    word-wrap: break-word;
+    padding-right: 6px;
+    white-space: pre-wrap;
+    scrollbar-width: thin;
+}
+.cake-details-price {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #222;
+    margin-bottom: 15px;
+}
+.cake-details-btn {
+    padding: 10px 20px;
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.cake-details-btn:hover {
+    background-color: #ff3385;
+}
+@media (max-width: 600px) {
+    .cake-details-card {
+        flex-direction: row;
+        align-items: center;
+    }
+    .cake-details-card img {
+        width: 50%;
+        max-height: 100%;
+    }
+    .cake-details-info {
+        align-items: flex-start;
+        text-align: left;
+        padding: 20px;
+        width: 50%;
+    }
+}

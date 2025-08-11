@@ -1,0 +1,89 @@
+.home-container {
+    padding: 2rem;
+    background: #fff0f5;
+    min-height: 100vh;
+}
+.home-title {
+    text-align: center;
+    color: #e91e63;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+.cake-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+.cake-card {
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.cake-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.cake-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.cake-info {
+    padding: 1rem;
+    text-align: center;
+}
+.cake-info h3 {
+    margin: 0.5rem 0;
+    color: #333;
+    font-size: 1.2rem;
+}
+.cake-description {
+    font-size: 0.95rem;
+    color: #444;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    margin: 5px 0;
+}
+.cake-price {
+    color: #e91e63;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.order-btn {
+    background: linear-gradient(135deg, #ffcc70, #ff8c00);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 20px;
+    margin-right: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.order-btn:hover {
+    background: linear-gradient(135deg, #ff8c00, #ffcc70);
+    transform: translateY(-2px);
+}
+.order-btn:active {
+    transform: scale(0.97);
+}
+.add-cart-btn {
+    background: linear-gradient(to right, #f78da7, #fddde6);
+    border: none;
+    padding: 8px 12px;
+    margin-left: 5px;
+    border-radius: 20px;
+    font-weight: bold;
+    color: #4b0f2f;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.add-cart-btn:hover {
+    background: linear-gradient(to right, #fddde6, #f78da7);
+}
